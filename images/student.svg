@@ -1,0 +1,84 @@
+<svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title>Professional BTech student hero illustration</title>
+  <desc>A confident Indian female Computer Science student standing with folded arms and a laptop in a modern computer lab.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eef2ff" />
+      <stop offset="100%" stop-color="#dcfdf3" />
+    </linearGradient>
+    <linearGradient id="blazer" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="laptop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c7d2fe" />
+      <stop offset="100%" stop-color="#bae6fd" />
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" rx="28" fill="url(#bg)" />
+  <g opacity="0.35">
+    <rect x="540" y="40" width="300" height="180" rx="28" fill="#ffffff" />
+    <rect x="560" y="60" width="257" height="140" rx="22" fill="#f8fafc" />
+    <path d="M550 180h280" stroke="#93c5fd" stroke-width="10" stroke-linecap="round" />
+  </g>
+  <g transform="translate(410 130)">
+    <rect x="64" y="0" width="240" height="140" rx="28" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+    <rect x="90" y="22" width="180" height="80" rx="18" fill="url(#laptop)" />
+    <rect x="110" y="42" width="100" height="14" rx="7" fill="#ffffff" opacity="0.9" />
+    <rect x="110" y="66" width="120" height="10" rx="5" fill="#ffffff" opacity="0.8" />
+    <rect x="110" y="84" width="80" height="10" rx="5" fill="#ffffff" opacity="0.8" />
+  </g>
+  <g transform="translate(120 98)">
+    <path d="M204 12c-32 16-54 52-54 94v234h232V116c0-48-38-86-86-86-20 0-38 8-52 20-14-12-28-18-46-18z" fill="url(#blazer)" />
+    <path d="M166 156c18 22 50 22 66 0" stroke="#ffffff" stroke-width="10" fill="none" opacity="0.85" />
+    <path d="M156 102c16 18 42 18 58 0" stroke="#ffffff" stroke-width="10" fill="none" opacity="0.8" />
+    <rect x="196" y="98" width="44" height="52" rx="18" fill="#1e40af" />
+    <rect x="206" y="104" width="24" height="36" rx="10" fill="url(#badge)" />
+    <path d="M210 128h12" stroke="#1e40af" stroke-width="4" stroke-linecap="round" />
+  </g>
+  <g transform="translate(128 124)">
+    <circle cx="226" cy="62" r="46" fill="#fed7aa" />
+    <path d="M194 70c6-8 16-12 26-12s20 4 26 12" stroke="#1e293b" stroke-width="6" fill="none" stroke-linecap="round" />
+    <circle cx="206" cy="76" r="6" fill="#1e293b" />
+    <circle cx="246" cy="76" r="6" fill="#1e293b" />
+    <path d="M198 104c14 16 34 16 48 0" stroke="#1e293b" stroke-width="6" fill="none" stroke-linecap="round" />
+  </g>
+  <g transform="translate(170 178)">
+    <path d="M54 116c8 24 32 42 58 42s50-18 58-42" stroke="#1e293b" stroke-width="8" fill="none" opacity="0.4" />
+  </g>
+  <g transform="translate(160 170)">
+    <path d="M152 66c-24 0-44 18-44 40s20 40 44 40 44-18 44-40-20-40-44-40z" fill="#1e40af" />
+  </g>
+  <g transform="translate(200 242)">
+    <path d="M0 0c0 0 28 14 36 54 8 36 4 54 4 54H0c2-28 8-56 12-82 6-34 14-40 0-26z" fill="#fde68a" opacity="0.95" />
+    <path d="M30 40c12 14 30 20 46 14" stroke="#fed7aa" stroke-width="12" fill="none" opacity="0.6" />
+  </g>
+  <g transform="translate(184 210)">
+    <path d="M16 168c32 44 56 64 94 56 20-4 32-24 30-48-4-36-24-70-50-90-16-12-34-16-52-10-18 6-30 26-32 42z" fill="#1e3a8a" />
+    <path d="M62 172c18 22 50 30 76 18" stroke="#ffffff" stroke-width="10" fill="none" opacity="0.8" />
+  </g>
+  <g transform="translate(200 466)">
+    <rect x="0" y="0" width="220" height="18" rx="9" fill="#94a3b8" opacity="0.35" />
+    <rect x="240" y="0" width="180" height="18" rx="9" fill="#94a3b8" opacity="0.35" />
+  </g>
+  <g transform="translate(304 314)">
+    <rect x="0" y="0" width="152" height="14" rx="7" fill="#ffffff" opacity="0.9" />
+    <rect x="0" y="24" width="120" height="14" rx="7" fill="#ffffff" opacity="0.9" />
+    <rect x="0" y="48" width="80" height="14" rx="7" fill="#ffffff" opacity="0.9" />
+  </g>
+  <g transform="translate(160 126)">
+    <path d="M110 0c0 16 12 26 26 26s26-10 26-26c0-8-2-14-6-18-6-8-16-10-26-10s-20 2-26 10c-4 4-6 10-6 18z" fill="#fde68a" />
+    <path d="M110 0c14 10 22 30 18 46" stroke="#1e293b" stroke-width="8" fill="none" opacity="0.6" />
+  </g>
+  <g transform="translate(280 118)">
+    <path d="M0 0c0 10 24 18 38 12" stroke="#ffffff" stroke-width="10" fill="none" opacity="0.85" />
+  </g>
+  <g transform="translate(520 292)">
+    <rect x="0" y="0" width="150" height="10" rx="5" fill="#94a3b8" opacity="0.4" />
+    <rect x="0" y="24" width="120" height="10" rx="5" fill="#94a3b8" opacity="0.4" />
+  </g>
+</svg>
